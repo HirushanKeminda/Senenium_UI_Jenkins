@@ -77,7 +77,7 @@ public class LoginTest {
             WebElement categoryTitleInput = wait.until(
                     ExpectedConditions.visibilityOfElementLocated(By.xpath("//span[contains(@class,'ant-input-affix-wrapper')]//input[@id='name']"))
             );
-            categoryTitleInput.sendKeys("Test Category0007");
+            categoryTitleInput.sendKeys("Test Category0009");
             Thread.sleep(1000);
             System.out.println("✅ Entered new category name");
 
@@ -85,7 +85,7 @@ public class LoginTest {
             WebElement categoryKeyInput = wait.until(
                     ExpectedConditions.visibilityOfElementLocated(By.id("key"))
             );
-            categoryKeyInput.sendKeys("Test Category key0007");
+            categoryKeyInput.sendKeys("Test Category key0009");
             Thread.sleep(1000);
             System.out.println("✅ Entered new category key");
 
